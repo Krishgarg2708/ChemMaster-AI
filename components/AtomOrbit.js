@@ -1,6 +1,5 @@
 "use client";
 
-// Electrons per principal shell, parsed from the element's own
 // electronic_configuration string (e.g. "[Ar]3d5 4s1" -> [2, 8, 13, 1]).
 const CORES = {
   He: [2],
