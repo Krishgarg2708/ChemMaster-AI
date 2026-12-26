@@ -1,6 +1,5 @@
 "use client";
 
-// electronic_configuration string (e.g. "[Ar]3d5 4s1" -> [2, 8, 13, 1]).
 const CORES = {
   He: [2],
   Ne: [2, 8],
